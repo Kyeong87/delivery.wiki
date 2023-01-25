@@ -135,9 +135,9 @@
 
   `GET`
 
-*  **Request Body**
+*  ** Request Param**
 
-   `none`
+   `period` : 0~3
 * **Success Response:**
 
     * **Code:** 200
